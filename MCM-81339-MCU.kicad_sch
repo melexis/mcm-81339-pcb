@@ -3327,16 +3327,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 81.28) (xy 127 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e1b526d-f95d-425f-bc62-c632917da035")
-	)
-	(wire
-		(pts
 			(xy 127 80.01) (xy 127 81.28)
 		)
 		(stroke
@@ -4484,6 +4474,16 @@
 			(type default)
 		)
 		(uuid "e1e244a5-b1d3-4ced-afdf-ffc52e006df3")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 127 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2229f92-dc07-4f08-b90e-48b7071a15b5")
 	)
 	(wire
 		(pts
@@ -6524,17 +6524,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 114.3 85.09 0)
+		(at 127 85.09 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "393b3b25-2606-4c0a-929a-eddebf68a242")
 		(property "Reference" "C19"
-			(at 110.49 83.8199 0)
+			(at 123.19 83.8199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6542,8 +6542,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 110.49 86.3599 0)
+		(property "Value" "10uF"
+			(at 123.19 86.3599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6552,7 +6552,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 113.3348 88.9 0)
+			(at 126.0348 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6561,7 +6561,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 114.3 85.09 0)
+			(at 127 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6570,7 +6570,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 85.09 0)
+			(at 127 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9172,7 +9172,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "da1f45a1-c297-46b3-ab47-f96f78d77b5a")
 		(property "Reference" "J11"
 			(at 121.92 27.94 0)
@@ -10253,17 +10253,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 127 85.09 0)
+		(at 114.3 85.09 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "fe3a015d-48ef-45fa-88ba-0606eb874617")
 		(property "Reference" "C21"
-			(at 123.19 83.8199 0)
+			(at 110.49 83.8199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10271,8 +10271,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 123.19 86.3599 0)
+		(property "Value" "~"
+			(at 110.49 86.3599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10281,7 +10281,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 126.0348 88.9 0)
+			(at 113.3348 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10290,7 +10290,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 85.09 0)
+			(at 114.3 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10299,7 +10299,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 85.09 0)
+			(at 114.3 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)

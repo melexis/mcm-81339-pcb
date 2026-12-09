@@ -1,4 +1,4 @@
-### Footprint positions - created on 2026-12-09T15:21:58+0100 ###
+### Footprint positions - created on 2026-12-09T15:33:27+0100 ###
 ### Printed by KiCad version 9.0.9-9.0.9~ubuntu25.10.1
 ## Unit = mm, Angle = deg.
 ## Side : top
@@ -21,9 +21,9 @@ C15       10uF                    C_1206_3216Metric                             
 C16       100nF                   C_0402_1005Metric                                          71.1200   -49.0220  -90.0000  top
 C17       1uF                     C_0402_1005Metric                                          70.1040   -49.0220   90.0000  top
 C18       10nF                    C_0805_2012Metric                                          80.3000   -81.1000    0.0000  top
-C19       ~                       C_1206_3216Metric                                          80.6750   -92.7500  180.0000  top
+C19       10uF                    C_1206_3216Metric                                          80.6750   -92.7500  180.0000  top
 C20       ~                       C_1206_3216Metric                                          64.0000   -87.9750  180.0000  top
-C21       10uF                    C_1206_3216Metric                                          80.6750   -90.2000  180.0000  top
+C21       ~                       C_1206_3216Metric                                          80.6750   -90.2000  180.0000  top
 C22       100pF                   C_0603_1608Metric                                          90.9000   -93.1000   90.0000  top
 C23       100nF                   C_0805_2012Metric                                          83.5000   -98.0000  -90.0000  top
 C24       100nF                   C_0805_2012Metric                                          81.2000   -95.1000  180.0000  top
@@ -105,7 +105,7 @@ U1        AZ1117CR-3.3TRG1        SOT-89-3                                      
 U2        LMR16006YQ              SOT-23-6                                                   92.0750   -67.9212  180.0000  top
 U3        TXS0102DCT              SSOP-8_2.95x2.8mm_P0.65mm                                  87.2270   -80.6500  180.0000  top
 U4        VN7040ASTR              SO-8_3.9x4.9mm_P1.27mm                                     78.3844   -72.6694  -90.0000  top
-U5        ESP32-S3-WROOM-1-N16R8  ESP32-S3-WROOM-2                                           82.9000   -51.2180    0.0000  top
+U5        ESP32-S3-WROOM-1-N16R8  ESP32-S3-WROOM-1                                           82.9000   -51.2180    0.0000  top
 U6        TMUX1219DCKR            SOT-363_SC-70-6                                            86.4514   -77.2010    0.0000  top
 U7        MLX81339-QFN24          QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm_ThermalVias            87.2500   -95.0000   90.0000  top
 U8        MLX81339-SO8            SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias      69.7500   -95.0000   90.0000  top

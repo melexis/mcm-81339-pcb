@@ -30,5 +30,6 @@
 
 ## Version 1.5
 
+* Fix: ESP32 footprint exposed path being off
 * Update: R12 to 4k7
 * Update: D5 to SD106WS
