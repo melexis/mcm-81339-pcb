@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "MCM-81339")
-		(date "2026-11-10")
+		(date "2026-12-09")
 		(rev "v1.5")
 		(company "Melexis")
 	)
@@ -5658,7 +5658,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "18f6cf89-9ee7-4156-b1e3-ea3b6173bed0")
 		(property "Reference" "J1"
 			(at 116.84 147.32 0)
@@ -6530,7 +6530,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "393b3b25-2606-4c0a-929a-eddebf68a242")
 		(property "Reference" "C19"
@@ -6542,7 +6542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" ""
 			(at 110.49 86.3599 0)
 			(effects
 				(font
@@ -6599,7 +6599,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3f1ada63-69f1-4633-88e7-9a8f01ef69bf")
 		(property "Reference" "R35"
 			(at 134.112 127.762 0)
@@ -6609,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 134.112 129.794 0)
 			(effects
 				(font
@@ -6862,7 +6862,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4e85e2bb-12e8-438a-836a-6a673ce92fcd")
 		(property "Reference" "D14"
 			(at 138.43 74.93 90)
@@ -6873,7 +6873,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 138.43 77.47 90)
 			(effects
 				(font
@@ -7394,7 +7394,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6bb0d940-2328-4014-b771-a31fe9f548a1")
 		(property "Reference" "J8"
@@ -8154,7 +8154,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a64dab10-6a95-4f9a-a18c-bb68c8aa95be")
 		(property "Reference" "C29"
 			(at 137.16 143.51 0)
@@ -8165,7 +8165,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 137.16 146.05 0)
 			(effects
 				(font
@@ -8483,7 +8483,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "bbb3515c-f225-410f-ae96-b97f3bf11555")
 		(property "Reference" "J9"
@@ -8558,7 +8558,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "be343f0d-5d62-4116-9b91-483389721d43")
 		(property "Reference" "R18"
@@ -8570,7 +8570,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 60.96 102.8699 0)
 			(effects
 				(font
@@ -8627,7 +8627,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c464d076-b956-4d7a-a66c-7dde5ceee4bb")
 		(property "Reference" "D15"
 			(at 231.14 92.71 90)
@@ -8638,7 +8638,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 231.14 95.25 90)
 			(effects
 				(font
@@ -9033,7 +9033,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d6878517-1740-4b28-9614-7fdfddb116cf")
 		(property "Reference" "C20"
@@ -9045,7 +9045,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 203.2 105.4099 0)
 			(effects
 				(font
@@ -9172,7 +9172,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "da1f45a1-c297-46b3-ab47-f96f78d77b5a")
 		(property "Reference" "J11"
 			(at 121.92 27.94 0)

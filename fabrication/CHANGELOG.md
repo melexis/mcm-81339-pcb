@@ -28,7 +28,7 @@
 * Update: cleanup fabrication layer and placement drawing
 * Update: change J6,J7 into J11
 
-## Version 1.4.1
+## Version 1.5
 
 * Update: R12 to 4k7
 * Update: D5 to SD106WS

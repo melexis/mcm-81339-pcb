@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.7-9.0.7~ubuntu24.04.1"
+      "Version": "9.0.9-9.0.9~ubuntu25.10.1"
     },
-    "CreationDate": "2026-01-28T20:04:06+01:00"
+    "CreationDate": "2026-12-09T15:21:41+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -49,11 +49,6 @@
       "FilePolarity": "Positive"
     },
     {
-      "Path": "MCM-81339-B_Paste.gbr",
-      "FileFunction": "SolderPaste,Bot",
-      "FilePolarity": "Positive"
-    },
-    {
       "Path": "MCM-81339-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
@@ -75,6 +70,11 @@
     }
   ],
   "MaterialStackup": [
+    {
+      "Type": "Legend",
+      "Color": "White",
+      "Name": "Top Silk Screen"
+    },
     {
       "Type": "SolderPaste",
       "Name": "Top Solder Paste"
