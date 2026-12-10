@@ -5335,7 +5335,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x03_Odd_Even"
+		(property "Value" "~"
 			(at 191.77 64.77 0)
 			(effects
 				(font

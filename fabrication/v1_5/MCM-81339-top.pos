@@ -1,4 +1,4 @@
-### Footprint positions - created on 2026-12-09T15:33:27+0100 ###
+### Footprint positions - created on 2026-12-10T16:03:38+0100 ###
 ### Printed by KiCad version 9.0.9-9.0.9~ubuntu25.10.1
 ## Unit = mm, Angle = deg.
 ## Side : top
@@ -54,15 +54,15 @@ D19       DESD5V0S1BA-7           D_SOD-323                                     
 FID1      Fiducial                Fiducial_0.75mm_Mask1.5mm                                  63.4000   -66.7000    0.0000  top
 FID2      Fiducial                Fiducial_0.75mm_Mask1.5mm                                  95.2500  -103.5500    0.0000  top
 FID3      Fiducial                Fiducial_0.75mm_Mask1.5mm                                  61.7500  -103.5500    0.0000  top
-J1        Conn_01x04              PinHeader_1x04_P2.54mm_Vertical                            93.7000   -90.6800    0.0000  top
-J2        Conn_01x02              PinHeader_1x02_P2.54mm_Vertical                            77.2300   -78.2271   90.0000  top
-J3        Conn_02x03_Odd_Even     PinHeader_1x06_P2.00mm_Vertical                            95.0000   -52.1000    0.0000  top
+J1        ~                       PinHeader_1x04_P2.54mm_Vertical                            93.7000   -90.6800    0.0000  top
+J2        ~                       PinHeader_1x02_P2.54mm_Vertical                            77.2300   -78.2271   90.0000  top
+J3        ~                       PinHeader_1x06_P2.00mm_Vertical                            95.0000   -52.1000    0.0000  top
 J4        Conn_01x04              PinHeader_1x04_P2.54mm_Vertical                            93.7000   -78.3000    0.0000  top
 J5        USB4105-GF-A            USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal    64.7000   -60.0000  -90.0000  top
-J8        Conn_01x04              PinHeader_1x04_P2.54mm_Vertical                            91.0600  -102.0000  -90.0000  top
-J9        Conn_01x04              PinHeader_1x04_P2.54mm_Vertical                            73.5600  -102.0000  -90.0000  top
+J8        ~                       PinHeader_1x04_P2.54mm_Vertical                            91.0600  -102.0000  -90.0000  top
+J9        ~                       PinHeader_1x04_P2.54mm_Vertical                            73.5600  -102.0000  -90.0000  top
 J10       694108301002            BarrelJack_Wuerth_6941xx301002                             72.5000   -73.3000  -90.0000  top
-J11       Conn_02x03_Odd_Even     PinHeader_2x03_P2.54mm_Vertical                            75.9600   -87.0000   90.0000  top
+J11       2057-PH2-06-UA-ND       PinHeader_2x03_P2.54mm_Vertical                            75.9600   -87.0000   90.0000  top
 L1        6.8uH                   HPC4018NF-Series                                           88.4174   -72.4000  -90.0000  top
 R1        2k                      R_0603_1608Metric                                          63.5508   -45.6000  180.0000  top
 R2        100k                    R_0402_1005Metric                                          89.4080   -67.4132  -90.0000  top

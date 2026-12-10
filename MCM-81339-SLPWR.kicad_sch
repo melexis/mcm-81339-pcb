@@ -3149,7 +3149,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "~"
 			(at 151.1299 64.77 0)
 			(effects
 				(font
