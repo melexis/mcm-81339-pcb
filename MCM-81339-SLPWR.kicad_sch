@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "MCM-81339")
-		(date "2026-11-10")
+		(date "2026-12-09")
 		(rev "v1.5")
 		(company "Melexis")
 	)
@@ -3137,7 +3137,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7039f4a1-3188-4b93-990f-580f3f4ad13a")
 		(property "Reference" "J2"
@@ -3149,7 +3149,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "~"
 			(at 151.1299 64.77 0)
 			(effects
 				(font
@@ -4296,7 +4296,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ff4dae53-ba55-4739-81cf-bf13d4a0d471")
 		(property "Reference" "R21"
@@ -4307,7 +4307,7 @@
 				)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 149.86 35.56 90)
 			(effects
 				(font
